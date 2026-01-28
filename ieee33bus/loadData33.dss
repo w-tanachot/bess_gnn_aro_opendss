@@ -1,0 +1,37 @@
+! =======================
+! 33-bus: P,Q per bus (3φ wye)
+! kv=12.66 is line-to-line
+! =======================
+New Load.B2  Bus1=2  Phases=3 Conn=wye kv=12.66 kW=0   kvar=0   vminpu=0.9 vmaxpu=1.1
+New Load.B3  Bus1=3  Phases=3 Conn=wye kv=12.66 kW=57  kvar=34  vminpu=0.9 vmaxpu=1.1
+New Load.B4  Bus1=4  Phases=3 Conn=wye kv=12.66 kW=51  kvar=23  vminpu=0.9 vmaxpu=1.1
+New Load.B5  Bus1=5  Phases=3 Conn=wye kv=12.66 kW=69  kvar=46  vminpu=0.9 vmaxpu=1.1
+New Load.B6  Bus1=6  Phases=3 Conn=wye kv=12.66 kW=34  kvar=17  vminpu=0.9 vmaxpu=1.1
+New Load.B7  Bus1=7  Phases=3 Conn=wye kv=12.66 kW=34  kvar=11  vminpu=0.9 vmaxpu=1.1
+New Load.B8  Bus1=8  Phases=3 Conn=wye kv=12.66 kW=114 kvar=57  vminpu=0.9 vmaxpu=1.1
+New Load.B9  Bus1=9  Phases=3 Conn=wye kv=12.66 kW=114 kvar=57  vminpu=0.9 vmaxpu=1.1
+New Load.B10 Bus1=10 Phases=3 Conn=wye kv=12.66 kW=34  kvar=11  vminpu=0.9 vmaxpu=1.1
+New Load.B11 Bus1=11 Phases=3 Conn=wye kv=12.66 kW=34  kvar=11  vminpu=0.9 vmaxpu=1.1
+New Load.B12 Bus1=12 Phases=3 Conn=wye kv=12.66 kW=26  kvar=17  vminpu=0.9 vmaxpu=1.1
+New Load.B13 Bus1=13 Phases=3 Conn=wye kv=12.66 kW=34  kvar=20  vminpu=0.9 vmaxpu=1.1
+New Load.B14 Bus1=14 Phases=3 Conn=wye kv=12.66 kW=34  kvar=20  vminpu=0.9 vmaxpu=1.1
+New Load.B15 Bus1=15 Phases=3 Conn=wye kv=12.66 kW=69  kvar=46  vminpu=0.9 vmaxpu=1.1
+New Load.B16 Bus1=16 Phases=3 Conn=wye kv=12.66 kW=34  kvar=6   vminpu=0.9 vmaxpu=1.1
+New Load.B17 Bus1=17 Phases=3 Conn=wye kv=12.66 kW=34  kvar=11  vminpu=0.9 vmaxpu=1.1
+New Load.B18 Bus1=18 Phases=3 Conn=wye kv=12.66 kW=34  kvar=11  vminpu=0.9 vmaxpu=1.1
+New Load.B19 Bus1=19 Phases=3 Conn=wye kv=12.66 kW=51  kvar=23  vminpu=0.9 vmaxpu=1.1
+New Load.B20 Bus1=20 Phases=3 Conn=wye kv=12.66 kW=51  kvar=23  vminpu=0.9 vmaxpu=1.1
+New Load.B21 Bus1=21 Phases=3 Conn=wye kv=12.66 kW=51  kvar=23  vminpu=0.9 vmaxpu=1.1
+New Load.B22 Bus1=22 Phases=3 Conn=wye kv=12.66 kW=51  kvar=23  vminpu=0.9 vmaxpu=1.1
+New Load.B23 Bus1=23 Phases=3 Conn=wye kv=12.66 kW=51  kvar=23  vminpu=0.9 vmaxpu=1.1
+New Load.B24 Bus1=24 Phases=3 Conn=wye kv=12.66 kW=51  kvar=29  vminpu=0.9 vmaxpu=1.1
+New Load.B25 Bus1=25 Phases=3 Conn=wye kv=12.66 kW=240 kvar=114 vminpu=0.9 vmaxpu=1.1
+New Load.B26 Bus1=26 Phases=3 Conn=wye kv=12.66 kW=240 kvar=114 vminpu=0.9 vmaxpu=1.1
+New Load.B27 Bus1=27 Phases=3 Conn=wye kv=12.66 kW=34  kvar=14  vminpu=0.9 vmaxpu=1.1
+New Load.B28 Bus1=28 Phases=3 Conn=wye kv=12.66 kW=34  kvar=14  vminpu=0.9 vmaxpu=1.1
+New Load.B29 Bus1=29 Phases=3 Conn=wye kv=12.66 kW=34  kvar=11  vminpu=0.9 vmaxpu=1.1
+New Load.B30 Bus1=30 Phases=3 Conn=wye kv=12.66 kW=69  kvar=40  vminpu=0.9 vmaxpu=1.1
+New Load.B31 Bus1=31 Phases=3 Conn=wye kv=12.66 kW=114 kvar=343 vminpu=0.9 vmaxpu=1.1
+New Load.B32 Bus1=32 Phases=3 Conn=wye kv=12.66 kW=86  kvar=40  vminpu=0.9 vmaxpu=1.1
+New Load.B33 Bus1=33 Phases=3 Conn=wye kv=12.66 kW=120 kvar=57  vminpu=0.9 vmaxpu=1.1
+
